@@ -1,0 +1,10 @@
+/.tools
+build/
+results/
+__pycache__/
+*.pyc
+*.p12
+*.jks
+*.keystore
+models/*.pth
+models/*.jpg
