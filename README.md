@@ -2,6 +2,9 @@
 
 Real-time, offline object detection on the Galaxy Note20 Ultra 5G. A custom Android app runs YOLOX-Nano on the phone’s DSP and overlays bounding boxes, class names and confidence scores on the rear-camera preview.
 
+> This project was developed for *Graduation Project 1* in the Department of Computer Science and Engineering at Konkuk University.  
+> 본 프로젝트는 건국대학교 컴퓨터공학부 졸업프로젝트1 결과물임.
+
 ## Device and model
 
 | Component | Configuration |
